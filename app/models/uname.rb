@@ -1,0 +1,2 @@
+class Uname < ApplicationRecord
+end

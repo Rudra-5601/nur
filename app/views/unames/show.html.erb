@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @uname %>
+
+<div>
+  <%= link_to "Edit this uname", edit_uname_path(@uname) %> |
+  <%= link_to "Back to unames", unames_path %>
+
+  <%= button_to "Destroy this uname", @uname, method: :delete %>
+</div>

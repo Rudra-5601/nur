@@ -1,0 +1,12 @@
+<% content_for :title, "Editing uname" %>
+
+<h1>Editing uname</h1>
+
+<%= render "form", uname: @uname %>
+
+<br>
+
+<div>
+  <%= link_to "Show this uname", @uname %> |
+  <%= link_to "Back to unames", unames_path %>
+</div>
