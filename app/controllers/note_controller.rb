@@ -1,0 +1,2 @@
+class NoteController < ApllicationController
+end

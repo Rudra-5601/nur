@@ -1,4 +1,9 @@
 Rails.application.routes.draw do
+  resources :welcomes
+  devise_for :models
+  devise_scope :model do
+  get "/models/sign_out", to: "devise/sessions#destroy"
+end
   resources :unames
   get "home/index" => "home#index"
   get "blogs/index"
